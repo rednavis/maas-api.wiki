@@ -10,3 +10,6 @@ User
 Catalog
 - 1
 - 2
+
+
+Validation rules (regex for email, at least - number of chars / digits)
